@@ -9,11 +9,3 @@ fi
 
 # rebuild the cache forcefully
 _nix_direnv_force_reload=1 direnv exec "/Users/srmes/Projects/portfolio" true
-
-# Update the mtime for .envrc.
-# This will cause direnv to reload again - but without re-building.
-touch "/Users/srmes/Projects/portfolio/.envrc"
-
-# Also update the timestamp of whatever profile_rc we have.
-# This makes sure that we know we are up to date.
-touch -r "/Users/srmes/Projects/portfolio/.envrc" "/Users/srmes/Projects/portfolio/.direnv"/*.rc

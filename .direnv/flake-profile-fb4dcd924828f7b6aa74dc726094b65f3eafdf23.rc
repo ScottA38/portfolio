@@ -7,17 +7,17 @@ AR='ar'
 export AR
 AS='as'
 export AS
-BASH='/nix/store/3zrx6av2d1141igkcn8477cvbfqpcmcf-bash-5.3p9/bin/bash'
+BASH='/nix/store/lb6nd0iyy9x0bm7yfx2fkw0wbjllg4ic-bash-5.3p15/bin/bash'
 CC='clang'
 export CC
-CONFIG_SHELL='/nix/store/3zrx6av2d1141igkcn8477cvbfqpcmcf-bash-5.3p9/bin/bash'
+CONFIG_SHELL='/nix/store/lb6nd0iyy9x0bm7yfx2fkw0wbjllg4ic-bash-5.3p15/bin/bash'
 export CONFIG_SHELL
 CXX='clang++'
 export CXX
-DEVELOPER_DIR='/nix/store/49rnbvkp4nywgr2pqcmii0dr4sbj9zs7-apple-sdk-14.4'
+DEVELOPER_DIR='/nix/store/rq88pmfxfl98jhzfhb46jvl0rl8nyd6g-apple-sdk-14.4'
 export DEVELOPER_DIR
 HOSTTYPE='aarch64'
-HOST_PATH='/nix/store/ik1b3z19bgk8lagf461zq222kxrpdynb-libiconv-109.100.2/bin:/nix/store/chdj76m79c3lbwdn6bflwlqa2n2igx02-coreutils-9.10/bin:/nix/store/laagkkm7lnm746374c4cii932b77pmaw-findutils-4.10.0/bin:/nix/store/0xkxjb418kdssdxx3c8filikjqhzxwcx-diffutils-3.12/bin:/nix/store/xzsihjm86aqgqarrzifrzr4sfchw4225-gnused-4.9/bin:/nix/store/5f96fidrw1fhyv8kxmx1d31m7qymlqdd-gnugrep-3.12/bin:/nix/store/i45ysli6zxj414lyyyhrl19ir3jkfdna-gawk-5.3.2/bin:/nix/store/2q9piicbr4dws7xi4xggb1nqs08k541h-gnutar-1.35/bin:/nix/store/ayfjrsaf6firgmr4h0a2v3g61yl07a6n-gzip-1.14/bin:/nix/store/7bp4xz524b106ay6hxp27k83p50ziv4w-bzip2-1.0.8-bin/bin:/nix/store/l8jkq4dnsknlxz436w6gw5rcm09mvq6p-gnumake-4.4.1/bin:/nix/store/3zrx6av2d1141igkcn8477cvbfqpcmcf-bash-5.3p9/bin:/nix/store/67a37s907bmcms143slallmjnsh2s7w8-patch-2.8/bin:/nix/store/61cj6q1qv2dibpmryaccn4drwc55ysv8-xz-5.8.2-bin/bin:/nix/store/z4nj80nfcllba9n6drf4axylzb24s15k-file-5.45/bin'
+HOST_PATH='/nix/store/ls125wfdax9gk2ryq7fgzrncpi6x5v2s-libiconv-115.100.1/bin:/nix/store/bv38kxd78jkqh1qwj30a8fl9z97m5pb8-coreutils-9.11/bin:/nix/store/jcvfavhc8li138517hyvh4bkwws7rjxi-findutils-4.11.0/bin:/nix/store/30j56ss3qxxs5qbwjx3q8ia6n4lhnh1y-diffutils-3.12/bin:/nix/store/bp2b9k4zj6yhgc6b7pywxqyq3k5vrw6b-gnused-4.10/bin:/nix/store/v6k8n41v9wwipghgp3lh1y9r9xymwr6p-gnugrep-3.12/bin:/nix/store/fsyfagb19c7az2dk4an05jgigx3k3yif-gawk-5.4.1/bin:/nix/store/lrasgm2f4d14gzcdjk406k2x2q65r7py-gnutar-1.35/bin:/nix/store/vg1lydi7c743748y38c96k78ahfdysh0-gzip-1.14/bin:/nix/store/69wqqrp9g23irb9k8kx65ww2jy87x0ws-bzip2-1.0.8-bin/bin:/nix/store/nzzp66yprdiqhlw013f0qqnvkz1bi7j1-gnumake-4.4.1/bin:/nix/store/lb6nd0iyy9x0bm7yfx2fkw0wbjllg4ic-bash-5.3p15/bin:/nix/store/4yx0sgqfr1fdjp8qd9kglaav3w5gi4xk-patch-2.8/bin:/nix/store/20gd7w1icvngsxdl0hcsqc65fz9djd7l-xz-5.8.3-bin/bin:/nix/store/3c6q827p9kmsz5j7sdpyxnfb7xyiklfj-file-5.48/bin'
 export HOST_PATH
 IFS=' 	
 '
@@ -28,22 +28,22 @@ export LD
 LD_DYLD_PATH='/usr/lib/dyld'
 export LD_DYLD_PATH
 LINENO='80'
-MACHTYPE='aarch64-apple-darwin25.2.0'
+MACHTYPE='aarch64-apple-darwin25.6.0'
 MACOSX_DEPLOYMENT_TARGET='14.0'
 export MACOSX_DEPLOYMENT_TARGET
 NIX_APPLE_SDK_VERSION='140400'
 export NIX_APPLE_SDK_VERSION
-NIX_BINTOOLS='/nix/store/qkqww6ccw4n4px5jzs1fkcg9yh1jnbxl-cctools-binutils-darwin-wrapper-1010.6'
+NIX_BINTOOLS='/nix/store/x30380056p4kqfq5x1war4yw0x8ndhws-cctools-binutils-darwin-wrapper-1010.6'
 export NIX_BINTOOLS
 NIX_BINTOOLS_WRAPPER_TARGET_HOST_arm64_apple_darwin='1'
 export NIX_BINTOOLS_WRAPPER_TARGET_HOST_arm64_apple_darwin
 NIX_BUILD_CORES='8'
 export NIX_BUILD_CORES
-NIX_CC='/nix/store/vl936sd1vj8s008akm3gibkgyqk30qhz-clang-wrapper-21.1.8'
+NIX_CC='/nix/store/2yfrcmkvspsrjhj283gdawqp37aghxva-clang-wrapper-21.1.8'
 export NIX_CC
 NIX_CC_WRAPPER_TARGET_HOST_arm64_apple_darwin='1'
 export NIX_CC_WRAPPER_TARGET_HOST_arm64_apple_darwin
-NIX_CFLAGS_COMPILE=' -frandom-seed=dvg0n0s1im -isystem /nix/store/cx0jd5mwhn7ihryyv0qp9d33f8s1iwb7-nodejs-24.13.0/include -fmacro-prefix-map=/nix/store/cx0jd5mwhn7ihryyv0qp9d33f8s1iwb7-nodejs-24.13.0=/nix/store/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-nodejs-24.13.0 -isystem /nix/store/g0r7lnyajlqwkkshzwcasa1swnqlr6fs-libcxx-20.1.0+apple-sdk-26.0/include -fmacro-prefix-map=/nix/store/g0r7lnyajlqwkkshzwcasa1swnqlr6fs-libcxx-20.1.0+apple-sdk-26.0=/nix/store/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-libcxx-20.1.0+apple-sdk-26.0 -isystem /nix/store/2adqlqhmwxglc2f0r7fxa5wdlavjn21r-compiler-rt-libc-21.1.8-dev/include -fmacro-prefix-map=/nix/store/2adqlqhmwxglc2f0r7fxa5wdlavjn21r-compiler-rt-libc-21.1.8-dev=/nix/store/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-compiler-rt-libc-21.1.8-dev -isystem /nix/store/gkyk559bh4zzxh0wfvzqi6zj3rdn0d9q-libiconv-109.100.2-dev/include -fmacro-prefix-map=/nix/store/gkyk559bh4zzxh0wfvzqi6zj3rdn0d9q-libiconv-109.100.2-dev=/nix/store/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-libiconv-109.100.2-dev -isystem /nix/store/y02fcdl0bx02pkmbsbxks8nmy7yxvanf-libresolv-91-dev/include -fmacro-prefix-map=/nix/store/y02fcdl0bx02pkmbsbxks8nmy7yxvanf-libresolv-91-dev=/nix/store/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-libresolv-91-dev -isystem /nix/store/w1q5dsq93j18clmn9pzqgl88n7v5j2v9-libsbuf-14.1.0-dev/include -fmacro-prefix-map=/nix/store/w1q5dsq93j18clmn9pzqgl88n7v5j2v9-libsbuf-14.1.0-dev=/nix/store/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-libsbuf-14.1.0-dev -isystem /nix/store/cx0jd5mwhn7ihryyv0qp9d33f8s1iwb7-nodejs-24.13.0/include -fmacro-prefix-map=/nix/store/cx0jd5mwhn7ihryyv0qp9d33f8s1iwb7-nodejs-24.13.0=/nix/store/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-nodejs-24.13.0 -isystem /nix/store/g0r7lnyajlqwkkshzwcasa1swnqlr6fs-libcxx-20.1.0+apple-sdk-26.0/include -fmacro-prefix-map=/nix/store/g0r7lnyajlqwkkshzwcasa1swnqlr6fs-libcxx-20.1.0+apple-sdk-26.0=/nix/store/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-libcxx-20.1.0+apple-sdk-26.0 -isystem /nix/store/2adqlqhmwxglc2f0r7fxa5wdlavjn21r-compiler-rt-libc-21.1.8-dev/include -fmacro-prefix-map=/nix/store/2adqlqhmwxglc2f0r7fxa5wdlavjn21r-compiler-rt-libc-21.1.8-dev=/nix/store/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-compiler-rt-libc-21.1.8-dev -isystem /nix/store/gkyk559bh4zzxh0wfvzqi6zj3rdn0d9q-libiconv-109.100.2-dev/include -fmacro-prefix-map=/nix/store/gkyk559bh4zzxh0wfvzqi6zj3rdn0d9q-libiconv-109.100.2-dev=/nix/store/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-libiconv-109.100.2-dev -isystem /nix/store/y02fcdl0bx02pkmbsbxks8nmy7yxvanf-libresolv-91-dev/include -fmacro-prefix-map=/nix/store/y02fcdl0bx02pkmbsbxks8nmy7yxvanf-libresolv-91-dev=/nix/store/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-libresolv-91-dev -isystem /nix/store/w1q5dsq93j18clmn9pzqgl88n7v5j2v9-libsbuf-14.1.0-dev/include -fmacro-prefix-map=/nix/store/w1q5dsq93j18clmn9pzqgl88n7v5j2v9-libsbuf-14.1.0-dev=/nix/store/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-libsbuf-14.1.0-dev'
+NIX_CFLAGS_COMPILE=' -frandom-seed=yc4g9qca32 -isystem /nix/store/7pn7zw2sciv3fih9l4xpyvx0q8hlrr0w-nodejs-24.20.0/include -fmacro-prefix-map=/nix/store/7pn7zw2sciv3fih9l4xpyvx0q8hlrr0w-nodejs-24.20.0=/nix/store/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-nodejs-24.20.0 -isystem /nix/store/9z187ss3liak3pngakax2ip7nb1dc7z5-libcxx-21.1.6+apple-sdk-26.5/include -fmacro-prefix-map=/nix/store/9z187ss3liak3pngakax2ip7nb1dc7z5-libcxx-21.1.6+apple-sdk-26.5=/nix/store/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-libcxx-21.1.6+apple-sdk-26.5 -isystem /nix/store/x4k46q92bkhm57z6j30mrjn41ijkyi8k-compiler-rt-libc-21.1.8-dev/include -fmacro-prefix-map=/nix/store/x4k46q92bkhm57z6j30mrjn41ijkyi8k-compiler-rt-libc-21.1.8-dev=/nix/store/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-compiler-rt-libc-21.1.8-dev -isystem /nix/store/2gydsp69sx90iq1adjghdi033k1z1xln-libiconv-115.100.1-dev/include -fmacro-prefix-map=/nix/store/2gydsp69sx90iq1adjghdi033k1z1xln-libiconv-115.100.1-dev=/nix/store/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-libiconv-115.100.1-dev -isystem /nix/store/80730qxa3wq1dg0x6i07zcvy4rg05mri-libresolv-96-dev/include -fmacro-prefix-map=/nix/store/80730qxa3wq1dg0x6i07zcvy4rg05mri-libresolv-96-dev=/nix/store/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-libresolv-96-dev -isystem /nix/store/q9xj92rp2jhbs7lrwah292kzvw00pp2k-libsbuf-14.1.0-dev/include -fmacro-prefix-map=/nix/store/q9xj92rp2jhbs7lrwah292kzvw00pp2k-libsbuf-14.1.0-dev=/nix/store/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-libsbuf-14.1.0-dev -isystem /nix/store/7pn7zw2sciv3fih9l4xpyvx0q8hlrr0w-nodejs-24.20.0/include -fmacro-prefix-map=/nix/store/7pn7zw2sciv3fih9l4xpyvx0q8hlrr0w-nodejs-24.20.0=/nix/store/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-nodejs-24.20.0 -isystem /nix/store/9z187ss3liak3pngakax2ip7nb1dc7z5-libcxx-21.1.6+apple-sdk-26.5/include -fmacro-prefix-map=/nix/store/9z187ss3liak3pngakax2ip7nb1dc7z5-libcxx-21.1.6+apple-sdk-26.5=/nix/store/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-libcxx-21.1.6+apple-sdk-26.5 -isystem /nix/store/x4k46q92bkhm57z6j30mrjn41ijkyi8k-compiler-rt-libc-21.1.8-dev/include -fmacro-prefix-map=/nix/store/x4k46q92bkhm57z6j30mrjn41ijkyi8k-compiler-rt-libc-21.1.8-dev=/nix/store/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-compiler-rt-libc-21.1.8-dev -isystem /nix/store/2gydsp69sx90iq1adjghdi033k1z1xln-libiconv-115.100.1-dev/include -fmacro-prefix-map=/nix/store/2gydsp69sx90iq1adjghdi033k1z1xln-libiconv-115.100.1-dev=/nix/store/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-libiconv-115.100.1-dev -isystem /nix/store/80730qxa3wq1dg0x6i07zcvy4rg05mri-libresolv-96-dev/include -fmacro-prefix-map=/nix/store/80730qxa3wq1dg0x6i07zcvy4rg05mri-libresolv-96-dev=/nix/store/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-libresolv-96-dev -isystem /nix/store/q9xj92rp2jhbs7lrwah292kzvw00pp2k-libsbuf-14.1.0-dev/include -fmacro-prefix-map=/nix/store/q9xj92rp2jhbs7lrwah292kzvw00pp2k-libsbuf-14.1.0-dev=/nix/store/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-libsbuf-14.1.0-dev'
 export NIX_CFLAGS_COMPILE
 NIX_DONT_SET_RPATH='1'
 export NIX_DONT_SET_RPATH
@@ -51,11 +51,11 @@ NIX_DONT_SET_RPATH_FOR_BUILD='1'
 export NIX_DONT_SET_RPATH_FOR_BUILD
 NIX_ENFORCE_NO_NATIVE='1'
 export NIX_ENFORCE_NO_NATIVE
-NIX_HARDENING_ENABLE='bindnow format fortify fortify3 libcxxhardeningextensive libcxxhardeningfast pic relro stackclashprotection stackprotector strictoverflow zerocallusedregs'
+NIX_HARDENING_ENABLE='bindnow format fortify fortify3 libcxxhardeningfast pic relro stackclashprotection stackprotector strictflexarrays1 strictoverflow zerocallusedregs'
 export NIX_HARDENING_ENABLE
 NIX_IGNORE_LD_THROUGH_GCC='1'
 export NIX_IGNORE_LD_THROUGH_GCC
-NIX_LDFLAGS=' -L/nix/store/g0r7lnyajlqwkkshzwcasa1swnqlr6fs-libcxx-20.1.0+apple-sdk-26.0/lib -L/nix/store/16j7rnr03s8ssn0q9nwf3ncj7aj2pqd3-compiler-rt-libc-21.1.8/lib -L/nix/store/ik1b3z19bgk8lagf461zq222kxrpdynb-libiconv-109.100.2/lib -L/nix/store/r0vyrwqczqhfa64ybmz1ag57ssvbxakh-libresolv-91/lib -L/nix/store/q0l5wfnkkhynp14mpl1pk33xhzsaif38-libsbuf-14.1.0/lib -L/nix/store/0zwkfp018d8qpx2lyppvn07rbgvblps4-libutil-72/lib -L/nix/store/g0r7lnyajlqwkkshzwcasa1swnqlr6fs-libcxx-20.1.0+apple-sdk-26.0/lib -L/nix/store/16j7rnr03s8ssn0q9nwf3ncj7aj2pqd3-compiler-rt-libc-21.1.8/lib -L/nix/store/ik1b3z19bgk8lagf461zq222kxrpdynb-libiconv-109.100.2/lib -L/nix/store/r0vyrwqczqhfa64ybmz1ag57ssvbxakh-libresolv-91/lib -L/nix/store/q0l5wfnkkhynp14mpl1pk33xhzsaif38-libsbuf-14.1.0/lib -L/nix/store/0zwkfp018d8qpx2lyppvn07rbgvblps4-libutil-72/lib'
+NIX_LDFLAGS=' -L/nix/store/9z187ss3liak3pngakax2ip7nb1dc7z5-libcxx-21.1.6+apple-sdk-26.5/lib -L/nix/store/cgqzafn0if8q4vsv6a1cajxid2rw4j5y-compiler-rt-libc-21.1.8/lib -L/nix/store/ls125wfdax9gk2ryq7fgzrncpi6x5v2s-libiconv-115.100.1/lib -L/nix/store/2zm5grik16b5vb89i3da7cnm8f5cgqdp-libresolv-96/lib -L/nix/store/7gxgs63mdwc0sfhl91s4if92k9mn5vhd-libsbuf-14.1.0/lib -L/nix/store/x9m3lp62vn6kfm8ay4mmy4lxjp55fyah-libutil-73/lib -L/nix/store/9z187ss3liak3pngakax2ip7nb1dc7z5-libcxx-21.1.6+apple-sdk-26.5/lib -L/nix/store/cgqzafn0if8q4vsv6a1cajxid2rw4j5y-compiler-rt-libc-21.1.8/lib -L/nix/store/ls125wfdax9gk2ryq7fgzrncpi6x5v2s-libiconv-115.100.1/lib -L/nix/store/2zm5grik16b5vb89i3da7cnm8f5cgqdp-libresolv-96/lib -L/nix/store/7gxgs63mdwc0sfhl91s4if92k9mn5vhd-libsbuf-14.1.0/lib -L/nix/store/x9m3lp62vn6kfm8ay4mmy4lxjp55fyah-libutil-73/lib'
 export NIX_LDFLAGS
 NIX_NO_SELF_RPATH='1'
 export NIX_NO_SELF_RPATH
@@ -70,17 +70,17 @@ export OBJDUMP
 OLDPWD=''
 export OLDPWD
 OPTERR='1'
-OSTYPE='darwin25.2.0'
-PATH='/nix/store/hj3rkkp4azj65qvalnbl6ax0sgrfgmgh-go-1.25.7/bin:/nix/store/b6pd0yrbg5czwi993nn9bajxp4dvpnlj-hugo-0.155.3/bin:/nix/store/lfdim7dp0hs27mlvzbsxylxypld5nqii-dart-sass-1.97.3/bin:/nix/store/l9y9k2x9pwqw2i93pm16zgs7v84xfahz-php-with-extensions-8.2.30/bin:/nix/store/7fs6pvb0zdzr5pwvjd56lcg4v50zm300-awscli2-2.33.2/bin:/nix/store/cx0jd5mwhn7ihryyv0qp9d33f8s1iwb7-nodejs-24.13.0/bin:/nix/store/70ww35hkzm1r6c81rdlcdc4pw8910rsm-node-dev-env/bin:/nix/store/ilzg288gvlydcdbzfgvwjb539y856q63-mongodb-atlas-cli-1.53.0/bin:/nix/store/vl936sd1vj8s008akm3gibkgyqk30qhz-clang-wrapper-21.1.8/bin:/nix/store/rr64nnycczvx7s1b110qmvqrlfcb6lsm-clang-21.1.8/bin:/nix/store/chdj76m79c3lbwdn6bflwlqa2n2igx02-coreutils-9.10/bin:/nix/store/qkqww6ccw4n4px5jzs1fkcg9yh1jnbxl-cctools-binutils-darwin-wrapper-1010.6/bin:/nix/store/020z53qny5xbgxi1r5j3l27r135zmrjy-cctools-binutils-darwin-1010.6/bin:/nix/store/4wy2b9dipk7h7c6i444ipys9kq00f4qc-xcbuild-0.1.1-unstable-2019-11-20-xcrun/bin:/nix/store/ik1b3z19bgk8lagf461zq222kxrpdynb-libiconv-109.100.2/bin:/nix/store/chdj76m79c3lbwdn6bflwlqa2n2igx02-coreutils-9.10/bin:/nix/store/laagkkm7lnm746374c4cii932b77pmaw-findutils-4.10.0/bin:/nix/store/0xkxjb418kdssdxx3c8filikjqhzxwcx-diffutils-3.12/bin:/nix/store/xzsihjm86aqgqarrzifrzr4sfchw4225-gnused-4.9/bin:/nix/store/5f96fidrw1fhyv8kxmx1d31m7qymlqdd-gnugrep-3.12/bin:/nix/store/i45ysli6zxj414lyyyhrl19ir3jkfdna-gawk-5.3.2/bin:/nix/store/2q9piicbr4dws7xi4xggb1nqs08k541h-gnutar-1.35/bin:/nix/store/ayfjrsaf6firgmr4h0a2v3g61yl07a6n-gzip-1.14/bin:/nix/store/7bp4xz524b106ay6hxp27k83p50ziv4w-bzip2-1.0.8-bin/bin:/nix/store/l8jkq4dnsknlxz436w6gw5rcm09mvq6p-gnumake-4.4.1/bin:/nix/store/3zrx6av2d1141igkcn8477cvbfqpcmcf-bash-5.3p9/bin:/nix/store/67a37s907bmcms143slallmjnsh2s7w8-patch-2.8/bin:/nix/store/61cj6q1qv2dibpmryaccn4drwc55ysv8-xz-5.8.2-bin/bin:/nix/store/z4nj80nfcllba9n6drf4axylzb24s15k-file-5.45/bin'
+OSTYPE='darwin25.6.0'
+PATH='/nix/store/ynhaddwnkhvlr6qn7scbrj1515k52gnw-go-1.26.7/bin:/nix/store/ilrjh4q90bg7b7lrrpxhsci36zvray35-hugo-0.166.0/bin:/nix/store/pld86l2jrk9hjlvlnpgmdjwpfmb1lhbx-dart-sass-1.104.0/bin:/nix/store/14xdxjkcqjyis0f5x8g8aznhkfkdp40s-php-with-extensions-8.2.33/bin:/nix/store/16099xhab793k0s4c4i1sxylmnhxdb22-awscli2-2.35.11/bin:/nix/store/7pn7zw2sciv3fih9l4xpyvx0q8hlrr0w-nodejs-24.20.0/bin:/nix/store/sbdmc89adc436wrz260igaj0kl4j6dsq-typescript-7.0.2/bin:/nix/store/rp4kpzmf22sw84r6f62q7y68d4pb3gbd-mongodb-atlas-cli-1.58.3/bin:/nix/store/2yfrcmkvspsrjhj283gdawqp37aghxva-clang-wrapper-21.1.8/bin:/nix/store/1g31prgnyak0bdszc40z72lmafkhjz64-clang-21.1.8/bin:/nix/store/bv38kxd78jkqh1qwj30a8fl9z97m5pb8-coreutils-9.11/bin:/nix/store/x30380056p4kqfq5x1war4yw0x8ndhws-cctools-binutils-darwin-wrapper-1010.6/bin:/nix/store/67105gg3dxn344vi8v8bf5y44v1rmqxf-cctools-binutils-darwin-1010.6/bin:/nix/store/jir5arrd0yli7d2pbaq39f2dd43156in-xcbuild-0.1.1-unstable-2019-11-20-xcrun/bin:/nix/store/ls125wfdax9gk2ryq7fgzrncpi6x5v2s-libiconv-115.100.1/bin:/nix/store/bv38kxd78jkqh1qwj30a8fl9z97m5pb8-coreutils-9.11/bin:/nix/store/jcvfavhc8li138517hyvh4bkwws7rjxi-findutils-4.11.0/bin:/nix/store/30j56ss3qxxs5qbwjx3q8ia6n4lhnh1y-diffutils-3.12/bin:/nix/store/bp2b9k4zj6yhgc6b7pywxqyq3k5vrw6b-gnused-4.10/bin:/nix/store/v6k8n41v9wwipghgp3lh1y9r9xymwr6p-gnugrep-3.12/bin:/nix/store/fsyfagb19c7az2dk4an05jgigx3k3yif-gawk-5.4.1/bin:/nix/store/lrasgm2f4d14gzcdjk406k2x2q65r7py-gnutar-1.35/bin:/nix/store/vg1lydi7c743748y38c96k78ahfdysh0-gzip-1.14/bin:/nix/store/69wqqrp9g23irb9k8kx65ww2jy87x0ws-bzip2-1.0.8-bin/bin:/nix/store/nzzp66yprdiqhlw013f0qqnvkz1bi7j1-gnumake-4.4.1/bin:/nix/store/lb6nd0iyy9x0bm7yfx2fkw0wbjllg4ic-bash-5.3p15/bin:/nix/store/4yx0sgqfr1fdjp8qd9kglaav3w5gi4xk-patch-2.8/bin:/nix/store/20gd7w1icvngsxdl0hcsqc65fz9djd7l-xz-5.8.3-bin/bin:/nix/store/3c6q827p9kmsz5j7sdpyxnfb7xyiklfj-file-5.48/bin'
 export PATH
-PATH_LOCALE='/nix/store/njmig5gp6llav5ds1yhvi7r0l38ihds3-locale-118/share/locale'
+PATH_LOCALE='/nix/store/qjl2xcnhamrclzzpkd75vsglb347s3ik-locale-118/share/locale'
 export PATH_LOCALE
 PS4='+ '
 RANLIB='ranlib'
 export RANLIB
-SDKROOT='/nix/store/49rnbvkp4nywgr2pqcmii0dr4sbj9zs7-apple-sdk-14.4/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk'
+SDKROOT='/nix/store/rq88pmfxfl98jhzfhb46jvl0rl8nyd6g-apple-sdk-14.4/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk'
 export SDKROOT
-SHELL='/nix/store/3zrx6av2d1141igkcn8477cvbfqpcmcf-bash-5.3p9/bin/bash'
+SHELL='/nix/store/lb6nd0iyy9x0bm7yfx2fkw0wbjllg4ic-bash-5.3p15/bin/bash'
 export SHELL
 SIZE='size'
 export SIZE
@@ -90,7 +90,7 @@ STRINGS='strings'
 export STRINGS
 STRIP='strip'
 export STRIP
-XDG_DATA_DIRS='/nix/store/hj3rkkp4azj65qvalnbl6ax0sgrfgmgh-go-1.25.7/share:/nix/store/b6pd0yrbg5czwi993nn9bajxp4dvpnlj-hugo-0.155.3/share:/nix/store/l9y9k2x9pwqw2i93pm16zgs7v84xfahz-php-with-extensions-8.2.30/share:/nix/store/7fs6pvb0zdzr5pwvjd56lcg4v50zm300-awscli2-2.33.2/share:/nix/store/cx0jd5mwhn7ihryyv0qp9d33f8s1iwb7-nodejs-24.13.0/share:/nix/store/ilzg288gvlydcdbzfgvwjb539y856q63-mongodb-atlas-cli-1.53.0/share'
+XDG_DATA_DIRS='/nix/store/ynhaddwnkhvlr6qn7scbrj1515k52gnw-go-1.26.7/share:/nix/store/ilrjh4q90bg7b7lrrpxhsci36zvray35-hugo-0.166.0/share:/nix/store/14xdxjkcqjyis0f5x8g8aznhkfkdp40s-php-with-extensions-8.2.33/share:/nix/store/16099xhab793k0s4c4i1sxylmnhxdb22-awscli2-2.35.11/share:/nix/store/7pn7zw2sciv3fih9l4xpyvx0q8hlrr0w-nodejs-24.20.0/share:/nix/store/rp4kpzmf22sw84r6f62q7y68d4pb3gbd-mongodb-atlas-cli-1.58.3/share'
 export XDG_DATA_DIRS
 ZERO_AR_DATE='1'
 export ZERO_AR_DATE
@@ -107,6 +107,8 @@ export __sandboxProfile
 __structuredAttrs=''
 export __structuredAttrs
 _substituteStream_has_warned_replace_deprecation='false'
+allowSubstitutes=''
+export allowSubstitutes
 buildInputs=''
 export buildInputs
 buildPhase='{ echo "------------------------------------------------------------";
@@ -119,14 +121,14 @@ buildPhase='{ echo "------------------------------------------------------------
 } >> "$out"
 '
 export buildPhase
-builder='/nix/store/3zrx6av2d1141igkcn8477cvbfqpcmcf-bash-5.3p9/bin/bash'
+builder='/nix/store/lb6nd0iyy9x0bm7yfx2fkw0wbjllg4ic-bash-5.3p15/bin/bash'
 export builder
 cmakeFlags=''
 export cmakeFlags
 configureFlags=''
 export configureFlags
-defaultBuildInputs='/nix/store/49rnbvkp4nywgr2pqcmii0dr4sbj9zs7-apple-sdk-14.4'
-defaultNativeBuildInputs='/nix/store/23c6sxdfaa5r38ihc7y575vv7j4qs4sk-update-autotools-gnu-config-scripts-hook /nix/store/0y5xmdb7qfvimjwbq7ibg1xdgkgjwqng-no-broken-symlinks.sh /nix/store/cv1d7p48379km6a85h4zp6kr86brh32q-audit-tmpdir.sh /nix/store/85clx3b0xkdf58jn161iy80y5223ilbi-compress-man-pages.sh /nix/store/p3l1a5y7nllfyrjn2krlwgcc3z0cd3fq-make-symlinks-relative.sh /nix/store/5yzw0vhkyszf2d179m0qfkgxmp5wjjx4-move-docs.sh /nix/store/fyaryjvghbkpfnsyw97hb3lyb37s1pd6-move-lib64.sh /nix/store/kd4xwxjpjxi71jkm6ka0np72if9rm3y0-move-sbin.sh /nix/store/pag6l61paj1dc9sv15l7bm5c17xn5kyk-move-systemd-user-units.sh /nix/store/cmzya9irvxzlkh7lfy6i82gbp0saxqj3-multiple-outputs.sh /nix/store/x8c40nfigps493a07sdr2pm5s9j1cdc0-patch-shebangs.sh /nix/store/cickvswrvann041nqxb0rxilc46svw1n-prune-libtool-files.sh /nix/store/xyff06pkhki3qy1ls77w10s0v79c9il0-reproducible-builds.sh /nix/store/z7k98578dfzi6l3hsvbivzm7hfqlk0zc-set-source-date-epoch-to-latest.sh /nix/store/pilsssjjdxvdphlg2h19p0bfx5q0jzkn-strip.sh /nix/store/vl936sd1vj8s008akm3gibkgyqk30qhz-clang-wrapper-21.1.8'
+defaultBuildInputs='/nix/store/rq88pmfxfl98jhzfhb46jvl0rl8nyd6g-apple-sdk-14.4'
+defaultNativeBuildInputs='/nix/store/8nbjk6p7v6px6y7i2k88jpyk3js8gqy2-update-autotools-gnu-config-scripts-hook /nix/store/0y5xmdb7qfvimjwbq7ibg1xdgkgjwqng-no-broken-symlinks.sh /nix/store/cv1d7p48379km6a85h4zp6kr86brh32q-audit-tmpdir.sh /nix/store/85clx3b0xkdf58jn161iy80y5223ilbi-compress-man-pages.sh /nix/store/p3l1a5y7nllfyrjn2krlwgcc3z0cd3fq-make-symlinks-relative.sh /nix/store/5yzw0vhkyszf2d179m0qfkgxmp5wjjx4-move-docs.sh /nix/store/fyaryjvghbkpfnsyw97hb3lyb37s1pd6-move-lib64.sh /nix/store/kd4xwxjpjxi71jkm6ka0np72if9rm3y0-move-sbin.sh /nix/store/pag6l61paj1dc9sv15l7bm5c17xn5kyk-move-systemd-user-units.sh /nix/store/cmzya9irvxzlkh7lfy6i82gbp0saxqj3-multiple-outputs.sh /nix/store/x8c40nfigps493a07sdr2pm5s9j1cdc0-patch-shebangs.sh /nix/store/cickvswrvann041nqxb0rxilc46svw1n-prune-libtool-files.sh /nix/store/xyff06pkhki3qy1ls77w10s0v79c9il0-reproducible-builds.sh /nix/store/z7k98578dfzi6l3hsvbivzm7hfqlk0zc-set-source-date-epoch-to-latest.sh /nix/store/89igyzp72y4ky0qyj4x5r52z84w203ki-strip.sh /nix/store/2yfrcmkvspsrjhj283gdawqp37aghxva-clang-wrapper-21.1.8'
 depsBuildBuild=''
 export depsBuildBuild
 depsBuildBuildPropagated=''
@@ -143,7 +145,7 @@ depsTargetTarget=''
 export depsTargetTarget
 depsTargetTargetPropagated=''
 export depsTargetTargetPropagated
-description='A node-specific toolchain'
+description='Node.js development environment'
 export description
 doCheck=''
 export doCheck
@@ -158,12 +160,12 @@ declare -a envHostHostHooks=('ccWrapper_addCVars' 'bintoolsWrapper_addLDVars' )
 declare -a envHostTargetHooks=('ccWrapper_addCVars' 'bintoolsWrapper_addLDVars' )
 declare -a envTargetTargetHooks=()
 declare -a fixupOutputHooks=('if [[ -z "${noAuditTmpdir-}" && -e "$prefix" ]]; then auditTmpdir "$prefix"; fi' 'if [ -z "${dontGzipMan-}" ]; then compressManPages "$prefix"; fi' '_moveLib64' '_moveSbin' '_moveSystemdUserUnits' 'patchShebangsAuto' '_pruneLibtoolFiles' '_doStrip' )
-initialPath='/nix/store/chdj76m79c3lbwdn6bflwlqa2n2igx02-coreutils-9.10 /nix/store/laagkkm7lnm746374c4cii932b77pmaw-findutils-4.10.0 /nix/store/0xkxjb418kdssdxx3c8filikjqhzxwcx-diffutils-3.12 /nix/store/xzsihjm86aqgqarrzifrzr4sfchw4225-gnused-4.9 /nix/store/5f96fidrw1fhyv8kxmx1d31m7qymlqdd-gnugrep-3.12 /nix/store/i45ysli6zxj414lyyyhrl19ir3jkfdna-gawk-5.3.2 /nix/store/2q9piicbr4dws7xi4xggb1nqs08k541h-gnutar-1.35 /nix/store/ayfjrsaf6firgmr4h0a2v3g61yl07a6n-gzip-1.14 /nix/store/7bp4xz524b106ay6hxp27k83p50ziv4w-bzip2-1.0.8-bin /nix/store/l8jkq4dnsknlxz436w6gw5rcm09mvq6p-gnumake-4.4.1 /nix/store/3zrx6av2d1141igkcn8477cvbfqpcmcf-bash-5.3p9 /nix/store/67a37s907bmcms143slallmjnsh2s7w8-patch-2.8 /nix/store/61cj6q1qv2dibpmryaccn4drwc55ysv8-xz-5.8.2-bin /nix/store/z4nj80nfcllba9n6drf4axylzb24s15k-file-5.45'
+initialPath='/nix/store/bv38kxd78jkqh1qwj30a8fl9z97m5pb8-coreutils-9.11 /nix/store/jcvfavhc8li138517hyvh4bkwws7rjxi-findutils-4.11.0 /nix/store/30j56ss3qxxs5qbwjx3q8ia6n4lhnh1y-diffutils-3.12 /nix/store/bp2b9k4zj6yhgc6b7pywxqyq3k5vrw6b-gnused-4.10 /nix/store/v6k8n41v9wwipghgp3lh1y9r9xymwr6p-gnugrep-3.12 /nix/store/fsyfagb19c7az2dk4an05jgigx3k3yif-gawk-5.4.1 /nix/store/lrasgm2f4d14gzcdjk406k2x2q65r7py-gnutar-1.35 /nix/store/vg1lydi7c743748y38c96k78ahfdysh0-gzip-1.14 /nix/store/69wqqrp9g23irb9k8kx65ww2jy87x0ws-bzip2-1.0.8-bin /nix/store/nzzp66yprdiqhlw013f0qqnvkz1bi7j1-gnumake-4.4.1 /nix/store/lb6nd0iyy9x0bm7yfx2fkw0wbjllg4ic-bash-5.3p15 /nix/store/4yx0sgqfr1fdjp8qd9kglaav3w5gi4xk-patch-2.8 /nix/store/20gd7w1icvngsxdl0hcsqc65fz9djd7l-xz-5.8.3-bin /nix/store/3c6q827p9kmsz5j7sdpyxnfb7xyiklfj-file-5.48'
 mesonFlags=''
 export mesonFlags
 name='node-dev-env'
 export name
-nativeBuildInputs='/nix/store/hj3rkkp4azj65qvalnbl6ax0sgrfgmgh-go-1.25.7 /nix/store/b6pd0yrbg5czwi993nn9bajxp4dvpnlj-hugo-0.155.3 /nix/store/lfdim7dp0hs27mlvzbsxylxypld5nqii-dart-sass-1.97.3 /nix/store/l9y9k2x9pwqw2i93pm16zgs7v84xfahz-php-with-extensions-8.2.30 /nix/store/7fs6pvb0zdzr5pwvjd56lcg4v50zm300-awscli2-2.33.2 /nix/store/cx0jd5mwhn7ihryyv0qp9d33f8s1iwb7-nodejs-24.13.0 /nix/store/70ww35hkzm1r6c81rdlcdc4pw8910rsm-node-dev-env /nix/store/ilzg288gvlydcdbzfgvwjb539y856q63-mongodb-atlas-cli-1.53.0'
+nativeBuildInputs='/nix/store/ynhaddwnkhvlr6qn7scbrj1515k52gnw-go-1.26.7 /nix/store/ilrjh4q90bg7b7lrrpxhsci36zvray35-hugo-0.166.0 /nix/store/pld86l2jrk9hjlvlnpgmdjwpfmb1lhbx-dart-sass-1.104.0 /nix/store/14xdxjkcqjyis0f5x8g8aznhkfkdp40s-php-with-extensions-8.2.33 /nix/store/16099xhab793k0s4c4i1sxylmnhxdb22-awscli2-2.35.11 /nix/store/7pn7zw2sciv3fih9l4xpyvx0q8hlrr0w-nodejs-24.20.0 /nix/store/sbdmc89adc436wrz260igaj0kl4j6dsq-typescript-7.0.2 /nix/store/rp4kpzmf22sw84r6f62q7y68d4pb3gbd-mongodb-atlas-cli-1.58.3'
 export nativeBuildInputs
 out='/Users/srmes/Projects/portfolio/outputs/out'
 export out
@@ -182,12 +184,12 @@ patches=''
 export patches
 phases='buildPhase'
 export phases
-pkg='/nix/store/49rnbvkp4nywgr2pqcmii0dr4sbj9zs7-apple-sdk-14.4'
+pkg='/nix/store/rq88pmfxfl98jhzfhb46jvl0rl8nyd6g-apple-sdk-14.4'
 declare -a pkgsBuildBuild=()
-declare -a pkgsBuildHost=('/nix/store/hj3rkkp4azj65qvalnbl6ax0sgrfgmgh-go-1.25.7' '/nix/store/b6pd0yrbg5czwi993nn9bajxp4dvpnlj-hugo-0.155.3' '/nix/store/lfdim7dp0hs27mlvzbsxylxypld5nqii-dart-sass-1.97.3' '/nix/store/l9y9k2x9pwqw2i93pm16zgs7v84xfahz-php-with-extensions-8.2.30' '/nix/store/7fs6pvb0zdzr5pwvjd56lcg4v50zm300-awscli2-2.33.2' '/nix/store/cx0jd5mwhn7ihryyv0qp9d33f8s1iwb7-nodejs-24.13.0' '/nix/store/70ww35hkzm1r6c81rdlcdc4pw8910rsm-node-dev-env' '/nix/store/ilzg288gvlydcdbzfgvwjb539y856q63-mongodb-atlas-cli-1.53.0' '/nix/store/23c6sxdfaa5r38ihc7y575vv7j4qs4sk-update-autotools-gnu-config-scripts-hook' '/nix/store/0y5xmdb7qfvimjwbq7ibg1xdgkgjwqng-no-broken-symlinks.sh' '/nix/store/cv1d7p48379km6a85h4zp6kr86brh32q-audit-tmpdir.sh' '/nix/store/85clx3b0xkdf58jn161iy80y5223ilbi-compress-man-pages.sh' '/nix/store/p3l1a5y7nllfyrjn2krlwgcc3z0cd3fq-make-symlinks-relative.sh' '/nix/store/5yzw0vhkyszf2d179m0qfkgxmp5wjjx4-move-docs.sh' '/nix/store/fyaryjvghbkpfnsyw97hb3lyb37s1pd6-move-lib64.sh' '/nix/store/kd4xwxjpjxi71jkm6ka0np72if9rm3y0-move-sbin.sh' '/nix/store/pag6l61paj1dc9sv15l7bm5c17xn5kyk-move-systemd-user-units.sh' '/nix/store/cmzya9irvxzlkh7lfy6i82gbp0saxqj3-multiple-outputs.sh' '/nix/store/x8c40nfigps493a07sdr2pm5s9j1cdc0-patch-shebangs.sh' '/nix/store/cickvswrvann041nqxb0rxilc46svw1n-prune-libtool-files.sh' '/nix/store/xyff06pkhki3qy1ls77w10s0v79c9il0-reproducible-builds.sh' '/nix/store/z7k98578dfzi6l3hsvbivzm7hfqlk0zc-set-source-date-epoch-to-latest.sh' '/nix/store/pilsssjjdxvdphlg2h19p0bfx5q0jzkn-strip.sh' '/nix/store/vl936sd1vj8s008akm3gibkgyqk30qhz-clang-wrapper-21.1.8' '/nix/store/qkqww6ccw4n4px5jzs1fkcg9yh1jnbxl-cctools-binutils-darwin-wrapper-1010.6' '/nix/store/4wy2b9dipk7h7c6i444ipys9kq00f4qc-xcbuild-0.1.1-unstable-2019-11-20-xcrun' )
+declare -a pkgsBuildHost=('/nix/store/ynhaddwnkhvlr6qn7scbrj1515k52gnw-go-1.26.7' '/nix/store/ilrjh4q90bg7b7lrrpxhsci36zvray35-hugo-0.166.0' '/nix/store/pld86l2jrk9hjlvlnpgmdjwpfmb1lhbx-dart-sass-1.104.0' '/nix/store/14xdxjkcqjyis0f5x8g8aznhkfkdp40s-php-with-extensions-8.2.33' '/nix/store/16099xhab793k0s4c4i1sxylmnhxdb22-awscli2-2.35.11' '/nix/store/7pn7zw2sciv3fih9l4xpyvx0q8hlrr0w-nodejs-24.20.0' '/nix/store/sbdmc89adc436wrz260igaj0kl4j6dsq-typescript-7.0.2' '/nix/store/rp4kpzmf22sw84r6f62q7y68d4pb3gbd-mongodb-atlas-cli-1.58.3' '/nix/store/8nbjk6p7v6px6y7i2k88jpyk3js8gqy2-update-autotools-gnu-config-scripts-hook' '/nix/store/0y5xmdb7qfvimjwbq7ibg1xdgkgjwqng-no-broken-symlinks.sh' '/nix/store/cv1d7p48379km6a85h4zp6kr86brh32q-audit-tmpdir.sh' '/nix/store/85clx3b0xkdf58jn161iy80y5223ilbi-compress-man-pages.sh' '/nix/store/p3l1a5y7nllfyrjn2krlwgcc3z0cd3fq-make-symlinks-relative.sh' '/nix/store/5yzw0vhkyszf2d179m0qfkgxmp5wjjx4-move-docs.sh' '/nix/store/fyaryjvghbkpfnsyw97hb3lyb37s1pd6-move-lib64.sh' '/nix/store/kd4xwxjpjxi71jkm6ka0np72if9rm3y0-move-sbin.sh' '/nix/store/pag6l61paj1dc9sv15l7bm5c17xn5kyk-move-systemd-user-units.sh' '/nix/store/cmzya9irvxzlkh7lfy6i82gbp0saxqj3-multiple-outputs.sh' '/nix/store/x8c40nfigps493a07sdr2pm5s9j1cdc0-patch-shebangs.sh' '/nix/store/cickvswrvann041nqxb0rxilc46svw1n-prune-libtool-files.sh' '/nix/store/xyff06pkhki3qy1ls77w10s0v79c9il0-reproducible-builds.sh' '/nix/store/z7k98578dfzi6l3hsvbivzm7hfqlk0zc-set-source-date-epoch-to-latest.sh' '/nix/store/89igyzp72y4ky0qyj4x5r52z84w203ki-strip.sh' '/nix/store/2yfrcmkvspsrjhj283gdawqp37aghxva-clang-wrapper-21.1.8' '/nix/store/x30380056p4kqfq5x1war4yw0x8ndhws-cctools-binutils-darwin-wrapper-1010.6' '/nix/store/jir5arrd0yli7d2pbaq39f2dd43156in-xcbuild-0.1.1-unstable-2019-11-20-xcrun' )
 declare -a pkgsBuildTarget=()
-declare -a pkgsHostHost=('/nix/store/g0r7lnyajlqwkkshzwcasa1swnqlr6fs-libcxx-20.1.0+apple-sdk-26.0' '/nix/store/2adqlqhmwxglc2f0r7fxa5wdlavjn21r-compiler-rt-libc-21.1.8-dev' '/nix/store/16j7rnr03s8ssn0q9nwf3ncj7aj2pqd3-compiler-rt-libc-21.1.8' )
-declare -a pkgsHostTarget=('/nix/store/49rnbvkp4nywgr2pqcmii0dr4sbj9zs7-apple-sdk-14.4' '/nix/store/gkyk559bh4zzxh0wfvzqi6zj3rdn0d9q-libiconv-109.100.2-dev' '/nix/store/ik1b3z19bgk8lagf461zq222kxrpdynb-libiconv-109.100.2' '/nix/store/y02fcdl0bx02pkmbsbxks8nmy7yxvanf-libresolv-91-dev' '/nix/store/r0vyrwqczqhfa64ybmz1ag57ssvbxakh-libresolv-91' '/nix/store/w1q5dsq93j18clmn9pzqgl88n7v5j2v9-libsbuf-14.1.0-dev' '/nix/store/q0l5wfnkkhynp14mpl1pk33xhzsaif38-libsbuf-14.1.0' '/nix/store/0zwkfp018d8qpx2lyppvn07rbgvblps4-libutil-72' )
+declare -a pkgsHostHost=('/nix/store/9z187ss3liak3pngakax2ip7nb1dc7z5-libcxx-21.1.6+apple-sdk-26.5' '/nix/store/x4k46q92bkhm57z6j30mrjn41ijkyi8k-compiler-rt-libc-21.1.8-dev' '/nix/store/cgqzafn0if8q4vsv6a1cajxid2rw4j5y-compiler-rt-libc-21.1.8' )
+declare -a pkgsHostTarget=('/nix/store/rq88pmfxfl98jhzfhb46jvl0rl8nyd6g-apple-sdk-14.4' '/nix/store/2gydsp69sx90iq1adjghdi033k1z1xln-libiconv-115.100.1-dev' '/nix/store/ls125wfdax9gk2ryq7fgzrncpi6x5v2s-libiconv-115.100.1' '/nix/store/80730qxa3wq1dg0x6i07zcvy4rg05mri-libresolv-96-dev' '/nix/store/2zm5grik16b5vb89i3da7cnm8f5cgqdp-libresolv-96' '/nix/store/q9xj92rp2jhbs7lrwah292kzvw00pp2k-libsbuf-14.1.0-dev' '/nix/store/7gxgs63mdwc0sfhl91s4if92k9mn5vhd-libsbuf-14.1.0' '/nix/store/x9m3lp62vn6kfm8ay4mmy4lxjp55fyah-libutil-73' )
 declare -a pkgsTargetTarget=()
 declare -a postFixupHooks=('noBrokenSymlinksInAllOutputs' '_makeSymlinksRelative' '_multioutPropagateDev' )
 declare -a postUnpackHooks=('_updateSourceDateEpochFromSourceRoot' )
@@ -204,11 +206,11 @@ declare -a propagatedHostDepFiles=('propagated-host-host-deps' 'propagated-build
 propagatedNativeBuildInputs=''
 export propagatedNativeBuildInputs
 declare -a propagatedTargetDepFiles=('propagated-target-target-deps' )
-shell='/nix/store/3zrx6av2d1141igkcn8477cvbfqpcmcf-bash-5.3p9/bin/bash'
+shell='/nix/store/lb6nd0iyy9x0bm7yfx2fkw0wbjllg4ic-bash-5.3p15/bin/bash'
 export shell
 shellHook=''
 export shellHook
-stdenv='/nix/store/nssnpv7ghq4f1fdm41q304dmak5aanjv-stdenv-darwin'
+stdenv='/nix/store/6fdgjdxr4lgxk8qnbsfv0fa2g407jznz-stdenv-darwin'
 export stdenv
 strictDeps=''
 export strictDeps
@@ -1901,7 +1903,7 @@ stripDirs ()
     done;
     paths=${pathsNew};
     if [ -n "${paths}" ]; then
-        echo "stripping (with command $cmd and flags $stripFlags) in $paths";
+        echo "stripping (with command $cmd and flags $stripFlags) in$paths";
         local striperr;
         striperr="$(mktemp --tmpdir="$TMPDIR" 'striperr.XXXXXX')";
         find $paths -type f "${excludeFlags[@]}" -a '!' -path "$prefix/lib/debug/*" -printf '%D-%i,%p\0' | sort -t, -k1,1 -u -z | cut -d, -f2- -z | xargs -r -0 -n1 -P "$NIX_BUILD_CORES" -- $cmd $stripFlags 2> "$striperr" || exit_code=$?;
@@ -2127,7 +2129,7 @@ updateAutotoolsGnuConfigScriptsPhase ()
         for f in $(find . -type f -name "$script");
         do
             echo "Updating Autotools / GNU config script to a newer upstream version: $f";
-            cp -f "/nix/store/xb4f90wzr6nca7a1wy9ry9p2hvlhhsxx-gnu-config-2024-01-01/$script" "$f";
+            cp -f "/nix/store/3i2mk8hfvnhgm00d9pprrqs8lc7qrdwz-gnu-config-2024-01-01/$script" "$f";
         done;
     done
 }
