@@ -48,5 +48,3 @@ The practise of Search Engine Optimisation is a melding of a wide range of scien
 Starting from humble beginnings , Search Engine Marketing
 
 The industry space of SEO is full of complex turns of phrase
-
-### What is SEO Optimisation?

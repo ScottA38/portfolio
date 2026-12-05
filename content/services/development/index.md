@@ -1,16 +1,16 @@
 ---
 title: "Web Development"
+weight: 5
 summary: "Scott Web Dev specialises in the production of **high-fidelity static websites**." 
 tags: [ "service", "description" ]
 ---
+## What makes us different?
 
-At Scott Web Dev, we specialise in robust, fast & reliable websites.
+The production of **high-fidelity static websites** using a set of principles known as the [JamStack](https://jamstack.org/) approach is the cornerstone of what we do here.
 
-## What makes our websites different?
+[JamStack](https://jamstack.org) websites are different - this is because they can **dramatically reduce the amount of code** which needs to be executed in order to see the page on the screen.
 
-Scott Web Dev specialises in the production of **high-fidelity static websites** using a set of principles known as the [JamStack](https://jamstack.org/) approach.
-
-[JamStack](https://jamstack.org) websites are highly efficient. This is because they **dramatically reduce the amount of code** which needs to be executed on a web server in order to see your page on your screen. As a reusult, they are typically _lightning-fast_ to load, _highly secure_ and _very cost-effective_ to produce.
+As a result, they are typically _lightning-fast_ to load, _highly secure_ and _very cost-effective_ to produce.
 
 <!-- Theyan web development approach which is centred around reducing the complexity of the make-up of a website, such that webpages can be delivered more quickly, the browsing experience for web users is more secure (due to a loac) -->
 
@@ -37,7 +37,7 @@ Your website represents a **virtual window into your World**, and it is of _cruc
 
 <!-- Your website should be something you cherish and present with confidence, not something that hides away at the bottom of an email footer! -->
 
-This phase of the process is not just a nicety, it is **a key foundation for our project**, allowing us to align as people and agree upon what features are an 'absolute yes!' and which aspects are definitely a 'hard no!
+This phase of the process is not just a nicety, it is **a key foundation for our project**, allowing us to align as people and agree upon what features are an emphatic 'yes, yes, yes!' and which aspects are definitely a 'hard no'!
 
 <!-- a good old chinwag, I can learn a bit about your story as a business so far, engage deeply in understanding the challenges unique to you in your daily work and visualise how I can make an effective statement for you or your team. -->
 
@@ -45,7 +45,7 @@ This phase of the process is not just a nicety, it is **a key foundation for our
 
 ### Design
 
-Think of the design phase like a sort _'creative fact-finding mission'_, where I grab a variety of options off a fictional clothes rail, allowing you time to try on the garments that speak to you the most and settle on a fit that suits you the best _(given the likely agreement of some alterations)_.
+Think of the design phase like a sort _'creative fact-finding mission'_, where we grab a variety of options off a fictional clothes rail, allowing you time to try on the garments that speak to you the most and settle on a fit that suits you the best _(given the likely agreement of some alterations)_.
 
 ![A clothes rail pictured side-on full of an assortment of different clothes](./fujiphilm-ojZ4wJNUM5w-unsplash.jpg)
 <sup><i>Image source: <a href="https://unsplash.com/@fujiphilm">Fujiphilm on Unsplash</a></i></sup>
@@ -56,7 +56,7 @@ To faciliate this, we will begin by browsing online catalogues for options for a
 
 Go with your gut, and let your senses guide you.
 
-When **selecting your _base_ theme**, try not to think too closely about the pre-existing colour scheme of the design, any extraneous text or missing functionalities that you would like - I am always on hand to provide expert alterations (and indeed, extra features) as desired during the Development phase.
+When **selecting your _base_ theme**, try not to think too closely about the pre-existing colour scheme of the design, any extraneous text or missing functionalities that you would like - I am always on hand to provide expert alterations (and indeed, extra features) as desired during this phase of Development.
 
 ### Development
 
@@ -102,6 +102,9 @@ Operating using the processes and tools outlined previously,   -->
 - Want to build up a repertoire of staff emails using your existing domain name? Nit  -->
 
 ### Maintenance
+
+![A close-up shot of someone operating a solder gun on a circuit board, near to a Thinkpad Laptop](./eric-stoynov-y25LI38cd9w-unsplash.jpg)
+<sup><i>Image credit: <a href="https://unsplash.com/@root_br">Lucas Moura on Unsplash</a></i></sup>
 
 I design my websites to stand the test of time. Typically, Jamstack websites are often particularly robust: due to their inherent simplicity they are often capable of representing you for years to come. For new customers, I guarantee that static websites will not require system upgrades within first 12 months, and if they do I will handle it free of charge<sup>*</sup>.
 

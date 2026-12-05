@@ -1,5 +1,6 @@
 ---
 title: "UX"
+weight: 70
 summary: "Considering the needs of your target audience from start to finish. Known as 'Website User Experience'"
 tags: [ "service", "seo" ] 
 ---

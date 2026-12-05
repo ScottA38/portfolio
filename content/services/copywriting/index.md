@@ -1,6 +1,13 @@
 ---
 title: 'Content'
+weight: 30
 summary: 'Helping you to illuminate the people behind the name through focussed techniques.'
+resources:
+- src: './evgeni-tcherkasski-SHA85I0G8K4-unsplash.jpg'
+  name: 'cover'
+  title: 'Hero image by Evgeni Tcherkassi on Unsplash.com'
+  params:
+    alt: 'A yellow-illuminated lighthouse shining out on a dark blue background'
 ---
 
 
