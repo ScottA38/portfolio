@@ -31,6 +31,8 @@ We can help you get there.
 
 Whether the final product be an email campaign, a story-rich founder video, a performant website or even something as simple as a flyer, we want you to receive something truly authentic and meaningful.
 
+### Our Services
+
 
 - [Website Development](/services/development)
 
@@ -51,4 +53,4 @@ Unique compositional techniques which present the authentic <u>you</u>.
 
 ### Let's get the ball rolling
 
-Want to skip the small-talk? Book a <u><b>free</b></u> consultation with me [for 30 minutes or less](https://calendly.com/scottwebdev-proton/30min) to get free advice about your website as well as how we can help improve it together.
+Want to skip the small-talk? [Book a <u><b>free</b></u> consultation](https://calendly.com/scottwebdev-proton/30min) for 30 minutes or less to get free advice about your website as well as how we can help improve it together.

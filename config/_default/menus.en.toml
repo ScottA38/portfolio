@@ -11,8 +11,8 @@
   weight = 40
 
 [[main]]
-  name = "The Scott A. Dev story"
-  pageRef = "/my-story"
+  name = "Talk to me"
+  url= "https://calendly.com/scottwebdev-proton/30min"
   weight = 20
 
 [[main]]
