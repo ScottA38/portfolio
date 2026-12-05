@@ -1,0 +1,16 @@
+{{ $name := .Get "name" }}
+{{ if $name }}
+  {{ $imageData := index site.Data.images $name }}
+  {{ if $imageData }}
+    {{ $cloudName := site.Params.cld.cloud_name }}
+    {{ $publicId := $imageData.public_id }}
+    {{ $src := printf "https://res.cloudinary.com/%s/image/upload/%s" $cloudName $publicId }}
+    {{ $alt := .Get "alt" | default $imageData.alt }}
+    {{ $caption := .Get "caption" | default $imageData.caption }}
+    {{ partial "cloudinary.html" (dict "src" $src "alt" $alt "caption" $caption) }}
+  {{ else }}
+    <p>Image "{{ $name }}" not found in data.</p>
+  {{ end }}
+{{ else }}
+  <p>No image name provided.</p>
+{{ end }}

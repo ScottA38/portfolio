@@ -11,12 +11,5 @@
             </div>
         {{- end -}}
     </section>
-    <section class="experience">
-        <h4>Experience</h4>
-        <div class="experience container">
-            {{ range site.Params.experienceItems }}
-                {{ partial "experience-item" . }}
-            {{ end }}
-        </div>
-    </section>
+    
 {{ end }}

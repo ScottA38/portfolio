@@ -98,6 +98,11 @@ disableTextInHeader = false
   excludedKinds = ["taxonomy", "term"]
 
 [taxonomy]
+
+# Cloudinary configuration
+[cld]
+  sizes = [400, 800, 1200, 1600]
+  cloud_name = "your-cloud-name"  # Replace with your actual Cloudinary cloud name
   showTermCount = true
   showHero = false
   # heroStyle = "background" # valid options: basic, big, background, thumbAndBackground

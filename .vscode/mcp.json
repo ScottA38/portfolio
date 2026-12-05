@@ -1,5 +1,9 @@
 {
   "servers": {
+    "seo-mcp": {
+      "command": "node",
+      "args": ["~/.local/seo-mcp/index.js"]
+    },
     "ga4-server": {
       "command": "pipx",
       "args": ["run", "analytics-mcp"],

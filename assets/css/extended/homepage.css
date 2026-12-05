@@ -1,3 +1,7 @@
+span#heading-sm-business {
+  color: #9198e5;
+}
+
 .site-blocks {
     display: grid;
     grid-auto-flow: row;

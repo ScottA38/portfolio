@@ -26,21 +26,19 @@ Search Engine Optimisation can be a cause of overwhelm for even the most technol
 
 Given how many aspects of a website's implementation can affect it's usefulness, SEO incorporates a huge umbrella of necessary concerns, including:
 
-- How the site is structured at the code level.
-    - Do the headings within the site follow a logical ordering pattern?
-    - Are visual elements within a page appropriately marked up with descriptive suppporting text?
+- How the site is tructured at the code level.
+  - Do the headings within the site follow a logical ordering pattern?
+  - Are visual elements within a page appropriately marked up with descriptive suppporting text?
 
 - How relevant is the content on your website in relation to key search terms or phrases that consumers use in order to find similar products?
-    - If you sell ethically-manufactured products for the bathroom (as does an existing client), 
+  - If you sell ethically-manufactured products for the bathroom (as does an existing client), 
 - Whether or not items such as image
 - How accessible the website code is for disabled users and assistive technologies
 - How fast the website loads
 -  
 
 As you may have gathered, in a general sense modern SEO depends significantly upon the overall functioning of a website or 'site health'.
-
-
- based upon key phrases within the main body of a webpage's text
+based upon key phrases within the main body of a webpage's text
 
 The practise of Search Engine Optimisation is a melding of a wide range of scientific and technological disciples, primarily:
 

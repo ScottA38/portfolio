@@ -1,51 +1,41 @@
 ---
 title: "Digital Design from A-Z"
-draft: true
+draft: false
 aliases:
   - /posts/inherent-biases-in-llms
 ---
 
-As the possibilities of A.I grow and [Large Language models](https://www.cloudflare.com/en-gb/learning/ai/what-is-large-language-model/) (LLMs) become progressively more accurate, a new paradigm is emerging in modern business: a large-scale shift towards A.I-generated design and written content production, at the detriment of classical human craftmanship. The scale of this shift is unprecedented: according to [colorwhistle.com](https://colorwhistle.com/statistics-ai-content/), as many as 67% of small business owners are using A.I to generate their content online.
+<!-- Industries worldwide are experiencing a mass-scale migration towards A.I-powered content production. According to [colorwhistle.com](https://colorwhistle.com/statistics-ai-content/), as many as 67% of small business owners are using A.I to generate their content online, a shift that would have been unprecedented until a mere 5 years ago. -->
 
-In the U.K, [surveys by the UK's Office for National Statistics](https://www.ons.gov.uk/peoplepopulationandcommunity/wellbeing/datasets/publicopinionsandsocialtrendsgreatbritainartificialintelligenceai) have shown a gradual but consitient growth in optimism towards A.I technologies, wheras a [worldwide independent survey](https://static.googleusercontent.com/media/publicpolicy.google/en//resources/ipsos_google_our-life-with-ai_2024_25.pdf) commissioned by Google reported that between 2023 and 2024, all major economic regions (and developing regions) witnessed at least an 8% increase in A.I usage.
+In the U.K, [surveys by the UK's Office for National Statistics](https://www.ons.gov.uk/peoplepopulationandcommunity/wellbeing/datasets/publicopinionsandsocialtrendsgreatbritainartificialintelligenceai) have shown a gradual but consitient growth in optimism towards A.I technologies. Moreover, [an independent Worldwide survey](https://static.googleusercontent.com/media/publicpolicy.google/en//resources/ipsos_google_our-life-with-ai_2024_25.pdf) commissioned by Google reported that between 2023 and 2024, all major economic regions (and developing regions) witnessed at least an 8% increase in A.I usage.
 
-As many of us invites superintelligent algorithms into decision making processes within both our personal and professional lives then, what subtle cues can we identify which may indicate that our thought processes have gone astray? Are there clues we can look for which show that we have gotten off track, be it from personal biases, or biases within the LLM model itself? 
+As more and more of us invites superintelligent algorithms our decision making processes within our personal and professional lives then, what subtle cues can we identify which may indicate that our thought processes have gone astray? Are there clues we can look for which show that we have gotten off track, be it from personal biases, or biases within the LLM model itself?
 
 <!--how can we be mindful that we do not offset our own decision-making authority through an overreliance on A.I tools? What subtle factors might be leading us astray in our quest to become more efficient in our work? The crucial term which is emerging in today's research into LLM's is that of bias - both from the machine and in our own minds.-->
 
-
-### Why LLMs
+## What is an LLM?
 
 LLMs (i.e: [Large Language Models](https://www.ibm.com/think/topics/large-language-models)) interpret text written by humans (in their natural style of communication), and provide an output written in a similarly humanisitic communication style.
 
 LLMs have fast response times, a high degree of accuracy, and provide relevant information even within nuanced, detailed contexts. Providers like [OpenAI's ChatGPT](https://openai.com/) and [Anthropic's Claude](https://claude.ai/login) offer basic versions of their service for free, with premium subscriptions available for those who want to access a higher level of reasoning skill.
 
-LLMs (like the human counterparts they mimic), are susceptible to a subtle but insidious detractor: bias. Bias could be introduced through multiple mechanics, for instance:
-
+<!-- LLMs (like the human counterparts they mimic), are susceptible to a subtle but insidious detractor: bias.
 
 ### What is bias?
 
-'Bias' derives [from the middle French](https://www.etymonline.com/word/bias) 'biasis', defined as "a slant", "a slope", or "an oblique".
+'Bias' derives [from the middle French](https://www.etymonline.com/word/bias) 'biasis', defined as "a slant", "a slope", or "an oblique". According to Wikipedia:
+
+> It seems to have entered English via the game of bowls, where it referred to balls made with a greater weight on one side. Then, it expanded to the figurative use, "a one-sided tendency of the mind", and, at first especially in law, "undue propensity or prejudice"
 
 ![A depiction of a 16th century game of Boules](./boules.jpeg)
 
-> In the old game of bowls, it was a technical term used in reference to balls made with a greater weight on one side, causing them to curve obliquely (1560s); hence the figurative use "a one-sided tendency of the mind" (1570s), and, at first especially in law, "undue propensity or prejudice."
-
-In the 21st century, however, most people would articulate bias in much more concrete terms, for instance:
+In most cases, however, modern society would articulate bias in much terms, for instance:
 
 > a systematic deviation from neutrality, arising from the subjective perspectives, beliefs, values, or agendas
 
 _credit: [CLRN](https://www.clrn.org/what-is-bias-in-history/)
 
-In modern World, the institution of modern Science informs the basis of many decisions we make. One of the perceived benefits of modern science it's ideals of objective truth - information
-The effects of psychological bias itself are too vast to mention. 
-
-The term 'bias' would grow to become a pivotal term for many areas of modern Science, from the natural sciences (i.e: to identifying unfair conditions or lack of objectivity in proving a theory), through to Psychology, where the identification of bias in the cognitive processes of a patient could  
-
-
-of an over-reliance on that we maintain a balanced mindset in the decisions we make whilst in regular contact with machine-learning algorithms?
-
-The crucial word to note here errors and assumptions are happening under the surface.
+A crucial concept to grasp here is that the errors and assumptions referred to by 'bias' (more specifically Cognitive Bias) are almost always happening under the surface.
 
 ## 1. Cognitive biases
 
@@ -58,7 +48,6 @@ mation in a way that confirms and reinforces pre-
 existing beliefs and opinions"
 
 Large Language models use a knowledge base sourced from the entirety of the web
-
 
 ### A report is due
 
@@ -101,14 +90,18 @@ Whilst the Dunning-Kruger effect focusses specifically upon existing competencie
  If we assume that Large Language Models are abundantly available and assumed to be used within the context of such a simplistic task, I believe that the innate psychological dispositions of humans will skew this picture significantly. As a result, here is a counter-proposition of the same situation I'd like to present to provide a more balanced view of a **real** humanistic reaction to 
 
 For the avoidance of doubt, let's assume that we are talking about tasks within a professional context (i.e: tasks which humans **must** )
-## 3. Inertia from abandoning existing ideas
+## 3. Inertia from abandoning existing ideas -->
 
 
 ## The fight for authenticity
 
+The volume of content which an A.I LLM can produce is far beyond the grasp of any kind of ordinary human capability. It is uncanny how much content A.I can produce vs. human-powered writing.
+
+Yet the way that Claude/ChatGPT/Co-Pilot write is essentially an amalgm of a wide range of sources, all neatly stitched together. You are likely to experience certain biases towards a specific writing style, and a certain lack of comprehension regarding more abstract genres of material (i.e: Satire).
+
+Certain A.I Chatbots allow a paradigm of steering instructions.
+
 To help illustrate why humans can _still_ write better than A.I, I would like to turn to the concept of ['Uncanny Valley'](https://www.britannica.com/topic/uncanny-valley) - a psychological phenomenon coined by Japanese Professor Masahiro Mori, who measured the emotional reaction of human subjects to the faces of progressively more human-looking android robots.
-
-
 
 - Human writing is clearly distinguishable, because it has texture
 - Well-crafted human can evoke intense emotional reaction, be it surprise, anger, disgust or sympathy
@@ -131,8 +124,6 @@ To invest in the Arts in a time of political uncertainty is an act of grace - a 
 Investing in the Arts as the World heats up
 
 has given rise to tech CEO billionares hell-bent on training inspid neural networks to produce detailed parodies of human expression. 
-
-If you are someone who (dares) waves the brush, inks the roller or produces a melody, Big Tech wants your resignation on the table by Monday morning.
 
 In this time of political uncertainty and warped Investing in Art is an act of rebellion. A gesture of defiance. A 
 

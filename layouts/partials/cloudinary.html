@@ -1,0 +1,34 @@
+{{ $imageSource := .src }}
+{{ if and site.Params.cld.sizes (strings.Contains $imageSource "res.cloudinary.com") }}
+    {{/* Define responsive sizes for `sizes` attribute in `<img>` tag */}}
+    {{ $sizes := slice }}
+    {{ range $i, $num := site.Params.cld.sizes }}
+        {{ if lt $i (sub (len site.Params.cld.sizes) 1) }}
+            {{ $sizes = $sizes | append (printf "(max-width: %dpx) %dpx" ( index site.Params.cld.sizes (add $i 1) ) $num) }}
+            {{ else }}
+            {{ $sizes = $sizes | append (printf "%dpx" $num) }}
+        {{ end }}
+    {{ end }}
+    {{ $sizeAttr := delimit $sizes ", " }}
+    {{/* Define `srcset` attribute for responsive images */}}
+    {{ $srcset := slice }}
+    {{ range site.Params.cld.sizes }}
+        {{ $transformedSrc := replace $imageSource "upload/" (printf "upload/w_%d,dpr_auto,c_scale,f_auto,q_auto/" .) }}
+        {{ $srcset = $srcset | append (printf "%s %dw" $transformedSrc .) }}
+    {{ end }}
+    {{ $srcsetAttr := delimit $srcset ", " }}
+    <div class="Image">
+    <img
+        src="{{ $imageSource }}"
+        srcset="{{ $srcsetAttr }}"
+        sizes="{{ $sizeAttr }}"
+        class="cld-responsive" alt="{{ .alt }}">
+        {{ if .caption}}
+            <figure>
+                <figcaption>{{ .caption }}</figcaption>
+            </figure>
+        {{ end }}
+    </div>
+{{ else }}
+    <img src="{{ $imageSource }}" alt="{{ .alt }}">
+{{ end }}
